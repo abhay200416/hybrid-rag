@@ -1,0 +1,46 @@
+[project]
+name = "hybrid-rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Your Name", email = "you@example.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "dotenv>=0.9.9",
+    "faiss-cpu>=1.16.1",
+    "fastapi>=0.168.1",
+    "langchain>=1.7.0",
+    "langchain-classic>=1.1.0",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.9.5",
+    "langchain-google-genai>=4.6.0",
+    "langchain-groq>=1.2.1",
+    "langchain-huggingface>=1.3.0",
+    "langchain-nvidia-ai-endpoints>=1.5.0",
+    "langchain-text-splitters>=1.2.0",
+    "langfuse>=5.3.0",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.4",
+    "pypdf>=7.4.0",
+    "pytest>=9.2.0",
+    "python-multipart>=0.0.35",
+    "ragas>=0.4.4",
+    "rank-bm25>=0.2.2",
+    "redis>=8.2.1",
+    "sentence-transformers>=6.3.0",
+    "streamlit>=1.68.0",
+    "uvicorn>=0.58.0",
+]
+
+[project.scripts]
+hybrid-rag = "src:main"
+
+[build-system]
+requires = ["uv_build>=0.12.15,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = ""
+module-name = "src"
